@@ -17,10 +17,7 @@ public sealed class Casilla
 
     public void VerificarTransitable() => terreno.VerificarTransitable(coordenada);
 
-    /// <summary>
-    /// Solo un <see cref="DispositivoDeLimpieza"/> puede pedirle a la casilla que se limpie.
-    /// Como el constructor del dispositivo es interno al vehículo, nadie más puede hacerlo.
-    /// </summary>
+
     public void SerLimpiadaPor(DispositivoDeLimpieza dispositivo)
     {
         ArgumentNullException.ThrowIfNull(dispositivo);
