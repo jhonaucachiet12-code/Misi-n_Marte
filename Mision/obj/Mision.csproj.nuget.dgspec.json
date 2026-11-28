@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\Usuario\\Documents\\GitHub\\Misión_Marte\\Mision\\Mision.csproj": {}
+    "C:\\Users\\Usuario\\Documents\\GitHub\\Misión_Marte\\Mision\\Mision.csproj": {}
   },
   "projects": {
-    "c:\\Users\\Usuario\\Documents\\GitHub\\Misión_Marte\\Mision\\Mision.csproj": {
+    "C:\\Users\\Usuario\\Documents\\GitHub\\Misión_Marte\\Mision\\Mision.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\Usuario\\Documents\\GitHub\\Misión_Marte\\Mision\\Mision.csproj",
+        "projectUniqueName": "C:\\Users\\Usuario\\Documents\\GitHub\\Misión_Marte\\Mision\\Mision.csproj",
         "projectName": "Mision",
-        "projectPath": "c:\\Users\\Usuario\\Documents\\GitHub\\Misión_Marte\\Mision\\Mision.csproj",
+        "projectPath": "C:\\Users\\Usuario\\Documents\\GitHub\\Misión_Marte\\Mision\\Mision.csproj",
         "packagesPath": "C:\\Users\\Usuario\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\Usuario\\Documents\\GitHub\\Misión_Marte\\Mision\\obj\\",
+        "outputPath": "C:\\Users\\Usuario\\Documents\\GitHub\\Misión_Marte\\Mision\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Usuario\\AppData\\Roaming\\NuGet\\NuGet.Config",
