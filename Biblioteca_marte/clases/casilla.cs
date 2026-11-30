@@ -4,7 +4,7 @@ using MisionMarte.Dominio.Terrenos;
 namespace MisionMarte.Dominio;
 
 
-public sealed class Casilla
+public  class Casilla
 {
     private readonly Coordenada coordenada;
     private Terreno terreno;

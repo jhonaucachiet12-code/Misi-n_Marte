@@ -1,11 +1,30 @@
 {
   "version": 4,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "Biblioteca_marte/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/Biblioteca_marte.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Biblioteca_marte.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "Biblioteca_marte/1.0.0": {
+      "type": "project",
+      "path": "../Biblioteca_marte/Biblioteca_marte.csproj",
+      "msbuildProject": "../Biblioteca_marte/Biblioteca_marte.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "Biblioteca_marte >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\Usuario\\.nuget\\packages\\": {}
@@ -34,7 +53,11 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\Usuario\\Documents\\GitHub\\Misión_Marte\\Biblioteca_marte\\Biblioteca_marte.csproj": {
+              "projectPath": "C:\\Users\\Usuario\\Documents\\GitHub\\Misión_Marte\\Biblioteca_marte\\Biblioteca_marte.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
