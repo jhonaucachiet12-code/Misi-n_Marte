@@ -5,8 +5,7 @@ using MisionMarte.Excepciones;
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 
-// Mapa 10x8. Fila de arriba = Norte (y = 7), fila de abajo = Sur (y = 0).
-//   '.' Piso Limpio   '*' Piso Sucio   '^' Montaña
+// Mapa 10x8. 
 var marte = new Marte(
     "..........",   // y = 7
     "..^.......",   // y = 6
@@ -21,7 +20,7 @@ var marte = new Marte(
 var rover = new MarsRover(marte, new Coordenada(0, 1), Direccion.Este);
 var car = new MarsCar(marte, new Coordenada(4, 3), Direccion.Este);
 
-// Polimorfismo: tratamos a los dos como "Vehiculo".
+
 Vehiculo[] flota = { rover, car };
 
 Titulo("Estado inicial");
