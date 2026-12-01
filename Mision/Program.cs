@@ -117,9 +117,8 @@ static void Titulo(string texto)
 
 static void Error(string mensaje)
 {
-    var anterior = Console.ForegroundColor;
-    Console.ForegroundColor = ConsoleColor.Red;
+    
     Console.WriteLine($"   ERROR: {mensaje}");
-    Console.ForegroundColor = anterior;
+   
 }
 
